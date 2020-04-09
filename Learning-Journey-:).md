@@ -13,7 +13,7 @@ It is a learning journey with full-stack open course from Helsinki Univ :)
    - The server forms the HTML documents
 
 #### c. DOM
-It is a programming interface which enables a program to change structure, style, and contents of web pages(documents)
+It is a programming interface that enables a program to change structure, style, and contents of web pages(documents). Various operations can be performed on the web pages using DOM-API. 
 
 #### d. SPA
 
