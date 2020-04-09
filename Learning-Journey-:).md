@@ -1,6 +1,6 @@
 It is a learning journey with full-stack open course from Helsinki Univ :) 
 
-1. Fundamentals of Web apps 
+### 1. Fundamentals of Web apps 
 
 a. HTTP 
 * Request & Response 
