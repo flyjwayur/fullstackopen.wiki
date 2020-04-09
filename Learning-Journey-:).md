@@ -3,9 +3,9 @@ It is a learning journey with full-stack open course from Helsinki Univ :)
 1. Fundamentals of Web apps 
 
 a. HTTP 
-    * Request & Response 
-    * HTTP status code (200 etc)
-    * UTF-8
+* Request & Response 
+* HTTP status code (200 etc)
+* UTF-8
 
 b. Traditional web app vs Modern web app 
  * Traditional web app
