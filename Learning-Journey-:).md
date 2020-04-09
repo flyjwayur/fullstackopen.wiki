@@ -15,7 +15,7 @@ It is a learning journey with full-stack open course from Helsinki Univ :)
 #### c. DOM
 It is a programming interface which enables a program to change structure, style, and contents of web pages(documents)
 
-
+#### d. SPA
 
 
  
